@@ -1,22 +1,23 @@
 #include "RGBColor.h"
 #include <math.h>
+#include <types.h>
 
 RGBColor::RGBColor()
 {
-    Initialize(0, 0, 0, 255);
+    Initialize(0, 0, 0, 0);
 }
 
-RGBColor::RGBColor(double r, double g, double b)
+RGBColor::RGBColor(RGBColorChanel r, RGBColorChanel g, RGBColorChanel b)
 {
     Initialize(r, g, b, 255);
 }
 
-RGBColor::RGBColor(double r, double g, double b, double a)
+RGBColor::RGBColor(RGBColorChanel r, RGBColorChanel g, RGBColorChanel b, RGBColorChanel a)
 {
     Initialize(r, g, b, a);
 }
 
-void RGBColor::Initialize(double r, double g, double b, double a)
+void RGBColor::Initialize(RGBColorChanel r, RGBColorChanel g, RGBColorChanel b, RGBColorChanel a)
 {
     this->r = r;
     this->g = g;

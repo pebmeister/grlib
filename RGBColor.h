@@ -1,6 +1,6 @@
 #pragma once
 
-template <class RGBColorChannl>
+template <class RGBColorChanel>
 class RGBColor
 {
 private:
@@ -9,15 +9,20 @@ private:
     static double Blend_Alpha_Value(double a, double b, double t);
 
 public:
-    RGBColorChannl r;
-    RGBColorChannl g;
-    RGBColorChannl b;
-    RGBColorChannl a;
+    RGBColorChanel r;
+    RGBColorChanel g;
+    RGBColorChanel b;
+    RGBColorChanel a;
+
+    double r_normal();
+    double g_normal();
+    double b_normal();
+    double a_normal();
 
     RGBColor();
-    RGBColor(RGBColorChannl r, RGBColorChannl g, RGBColorChannl b);
-    RGBColor(double r, double g, double b, double a);
+    RGBColor(RGBColorChanel r, RGBColorChanel g, RGBColorChanel b);
+    RGBColor(RGBColorChanel r, RGBColorChanel g, RGBColorChanel b, RGBColorChanel a);
 
-    RGBColor* Blend(RGBColorChannl rgb, double t);
+    RGBColor* Blend(RGBColorChanel rgb, double t);
 };
 
